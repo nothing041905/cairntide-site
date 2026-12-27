@@ -30,6 +30,7 @@ let lang='zh';
 btn.addEventListener('click',()=>{
  lang=lang==='zh'?'en':'zh';const d=lang==='en'?en:zh;
  each((e,k,p)=>e[p]=d[k]);
+ document.querySelectorAll('nav a[href^="./"]').forEach(a=>a.setAttribute('href',a.getAttribute('href').split('?')[0]+(lang==='en'?'?lang=en':'')));
  root.lang=lang==='en'?'en':'zh-Hant-HK';document.title=titles[lang];
  btn.textContent=lang==='en'?'中文':'English';btn.lang=lang==='en'?'zh-Hant-HK':'en';
 });
