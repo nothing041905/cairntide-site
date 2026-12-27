@@ -1,0 +1,50 @@
+/* 產品子頁面專用；首頁不載入這個檔案 */
+.p-hero{color:#fff;background:var(--color-moss);padding-block:clamp(7.5rem,11vw,9rem) clamp(var(--space-12),6vw,var(--space-20))}
+.sea .p-hero{background:var(--color-sea)}
+.p-hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(var(--space-10),7vw,var(--space-24));align-items:center}
+.p-hero h1{font-size:clamp(2.25rem,1.2rem + 3.9vw,4.25rem)}
+.p-hero .lede{color:#dbe8e2}
+.p-hero .button{margin-top:var(--space-8)}
+.p-hero .phone{max-width:19rem;justify-self:end;border-color:#03110d}
+.p-hero :focus-visible{outline-color:#fff}
+.stage{margin-top:var(--space-5);font-size:var(--text-sm);color:var(--color-dawn)}
+.site-header [aria-current=page]{text-decoration:underline;text-underline-offset:.35em}
+.block{padding-block:clamp(var(--space-16),8vw,var(--space-24))}
+.block+.block{border-top:1px solid rgb(16 41 31/.18)}
+.block>.wrap>.lede{color:var(--color-text-muted)}
+.split{display:grid;grid-template-columns:1fr 1.5fr;gap:var(--space-8) var(--space-16);align-items:start}
+.split .checks{margin-top:0}
+.split .lede{color:var(--color-text-muted)}
+.checks dd+dd{grid-column:2}
+.route{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-8);margin-top:var(--space-12)}
+.route li{border-top:3px solid var(--color-primary);padding-top:var(--space-4)}
+.sea .route li{border-color:#1b6470}
+.route p{margin-top:var(--space-2);color:var(--color-text-muted)}
+.game{background:var(--color-moss);color:#e6f0ea}
+.game>.wrap>.lede,.game figcaption{color:#b3cabf}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-5);margin-top:var(--space-10)}
+.shots img{width:100%;border-radius:var(--radius-lg)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-6)}
+.pair .phone{border-color:#03151a;border-radius:clamp(1.4rem,3vw,2.25rem)}
+.next{background:var(--color-sea);color:var(--color-sea-text);padding-block:var(--space-16)}
+.sea .next{background:var(--color-moss)}
+.next .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-6)}
+.next p{color:var(--color-sea-muted);margin-top:var(--space-2)}
+.next h2{font-size:clamp(1.5rem,1.2rem + 1.4vw,2.25rem)}
+.next :focus-visible{outline-color:#fff}
+.limits li{margin-top:var(--space-3);padding-bottom:var(--space-3);border-bottom:1px solid rgb(16 41 31/.18);max-width:none}
+.limits{list-style:none}.limits li:first-child{margin-top:0}
+@media(max-width:800px){
+ .p-hero .wrap,.split{grid-template-columns:minmax(0,1fr)}
+ .p-hero .phone{justify-self:center;max-width:16rem}
+ .route{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+ .p-hero{padding-top:8.5rem}
+ .route,.shots{grid-template-columns:minmax(0,1fr)}
+ .checks dd+dd{grid-column:1}
+ .pair{gap:var(--space-3)}
+}
+
+/* The app screenshots have their own rounded corners; clip past them. */
+.game img{border-radius:0;clip-path:inset(0 round 6.5% / 6.9%)}
