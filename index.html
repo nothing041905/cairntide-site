@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CairnTide｜出發前用的安全工具</title>
+<meta name="description" content="CairnTide 製作山守（行山出發前評估）和歸岸（船員疲勞自評）。兩個產品均在開發中。">
+<meta name="theme-color" content="#0a2830">
+<link rel="canonical" href="https://cairntide.com/">
+<meta property="og:title" content="CairnTide｜出發前用的安全工具">
+<meta property="og:description" content="山守給行山的人，歸岸給船員和船舶管理人員。">
+<meta property="og:image" content="https://cairntide.com/assets/hero.jpg">
+<meta property="og:url" content="https://cairntide.com/">
+<link rel="icon" type="image/svg+xml" href="./assets/crew-symbol.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Hei+HK:wght@400;600&family=Chiron+Sung+HK:wght@600&display=swap">
+<link rel="stylesheet" href="./base.css"><link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">跳到內容</a>
+<header class="site-header"><div class="wrap">
+ <a class="wordmark" href="#top">CairnTide</a>
+ <nav aria-label="主要導覽" data-label="navLabel"><a href="#mountainguard" data-t="navMg">山守</a><a href="#crew" data-t="navCrew">歸岸</a><a href="#name" data-t="navName">名字</a></nav>
+ <button class="lang" type="button" lang="en">English</button>
+</div></header>
+<main id="main">
+<section class="hero" id="top">
+ <img src="./assets/hero.jpg" width="1920" height="1080" alt="" fetchpriority="high">
+ <div class="wrap">
+  <h1><span data-t="h1a">上山、出海之前，</span><span data-t="h1b">先看清楚。</span></h1>
+  <p data-t="heroP">CairnTide 做出發前用的安全工具。現在有兩個：山守給行山的人，歸岸給船員和船舶管理人員。</p>
+  <a class="button" href="#mountainguard" data-t="cta">看看山守</a>
+ </div>
+</section>
+
+<section class="mg" id="mountainguard"><div class="wrap">
+ <div>
+  <p class="product-name"><img src="./assets/mountainguard-icon.png" width="44" height="44" alt=""><span data-t="mgName">山守 MountainGuard</span></p>
+  <h2><span data-t="mgH">今天這條路線，</span> <span data-t="mgH2">適合現在的你嗎？</span></h2>
+  <p class="lede" data-t="mgP">同一條山徑，換個天氣、換個狀態，就是另一回事。山守把路線和你當下的身體狀況放在一起看，出發前給你一個建議，也告訴你理由和信心度。</p>
+  <dl class="checks">
+   <div><dt data-t="c1">環境</dt><dd data-t="c1p">風、雨、能見度、溫度和路面狀況。</dd></div>
+   <div><dt data-t="c2">你的狀態</dt><dd data-t="c2p">讀取你授權的健康資料，或者自己填寫今天的感覺。</dd></div>
+   <div><dt data-t="c3">路線風險</dt><dd data-t="c3p">風險標籤、適合人群，以及資料有多久沒更新。</dd></div>
+  </dl>
+  <p class="after" data-t="mgAfter">結果只有三種：建議出發、建議降級、不建議。資料不足或過期時，判斷會更保守。</p>
+  <div class="status"><h3 data-t="mgS">開發中，尚未上架</h3>
+   <p data-t="mgS1">需要 iOS 17 或以上。現時的 10 條香港路線是示範資料，不應作為真實行山依據。</p>
+   <p data-t="mgS2">山守不是救援服務，SOS 不會自動報警或聯絡任何人；也不提供醫療診斷。緊急時請直接致電當地緊急服務。</p>
+   <p data-t="mgS3">健康資料和 SOS 記錄不會上傳。GPS 軌跡只會在你主動上傳行程，或在帖子附上路線時上傳。</p></div>
+ </div>
+ <figure><img class="phone" id="mg-shot" src="./assets/mountainguard-zh.jpg" width="552" height="1200" loading="lazy" alt="山守路線庫畫面，列出香港路線及每條路線的建議" data-alt="mgAlt"><figcaption data-t="mgCap">山守的路線庫，開發版本畫面。</figcaption></figure>
+</div></section>
+
+<section class="crew" id="crew"><div class="wrap">
+ <div class="crew-head"><div>
+  <p class="product-name"><img src="./assets/crew-symbol.svg" width="44" height="44" alt=""><span><span data-t="crName">歸岸 CairnTide Crew</span> <span class="tag" data-t="crTag">船員疲勞自評</span></span></p>
+  <h2><span data-t="crH">出海的人，</span> <span data-t="crH2">都該平安回家。</span></h2></div>
+  <p class="lede" data-t="crP">歸岸由這個心願開始。值班之前，先說說有多累：船員在 iPhone 做自評，管理人員在 iPad 看到結果，再決定怎樣關心和跟進。分數用來開始對話，不是用來判定誰可以值班。</p>
+ </div>
+ <figure><div class="screens"><img class="ipad" src="./assets/crew-ipad.jpg" width="1500" height="860" loading="lazy" alt="iPad 管理端總覽，顯示已載入的船員帳戶和自評數目" data-alt="ipadAlt"><img class="phone" src="./assets/crew-iphone.jpg" width="552" height="1200" loading="lazy" alt="iPhone 船員端首頁，今日自評尚未完成" data-alt="iphoneAlt"></div>
+ <figcaption data-t="crCap">iPad 管理端（改名前的畫面）與 iPhone 船員端，均為原型，內含測試資料。</figcaption></figure>
+ <ol class="steps">
+  <li><h3 data-t="s1">船員自評</h3><p data-t="s1p">在 iPhone 回答疲勞問題，查看自己的分數和 7 天趨勢。</p></li>
+  <li><h3 data-t="s2">手錶可有可無</h3><p data-t="s2p">有 Apple Watch 而又授權時，可以加入心率等資料作參考。沒有手錶，一樣可以自評。</p></li>
+  <li><h3 data-t="s3">由人跟進</h3><p data-t="s3p">管理人員在 iPad 查看獲分配船員的最新自評，並自行安排值更表。</p></li>
+ </ol>
+ <div class="status"><h3 data-t="crS">畢業專題原型</h3>
+  <p data-t="crS1">評分方法未經驗證，也未在船上試行。它不是醫療裝置，不能判定是否適合值班，不應用於懲處，也不是工時合規系統或緊急服務。</p></div>
+</div></section>
+
+<section class="name" id="name"><div class="wrap">
+ <h2 data-t="nH">一堆石，一片潮。</h2>
+ <div><p data-t="nP1">Cairn 是山徑上疊起來的石堆，後來的人看到它，就知道路在哪裡。Tide 是潮水，出海的人要先知道它何時漲、何時退。</p>
+ <p data-t="nP2">兩樣東西都不會替你走路或開船，但出發前值得看一眼。</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 CairnTide</div></footer>
+</body></html>
