@@ -48,3 +48,6 @@
 
 /* The app screenshots have their own rounded corners; clip past them. */
 .game img{border-radius:0;clip-path:inset(0 round 6.5% / 6.9%)}
+
+/* 價格 */
+.checks .price{font-size:var(--text-lg);font-weight:600;color:var(--color-text);font-variant-numeric:lining-nums tabular-nums}
