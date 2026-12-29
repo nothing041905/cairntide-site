@@ -51,3 +51,24 @@
 
 /* 價格 */
 .checks .price{font-size:var(--text-lg);font-weight:600;color:var(--color-text);font-variant-numeric:lining-nums tabular-nums}
+
+.mail{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:600;text-underline-offset:.25em;overflow-wrap:anywhere}
+footer .mail{font-weight:400;margin-left:var(--space-4)}
+
+/* 模擬 */
+.sim-shot{margin-top:var(--space-10)}
+.sim-shot img{width:100%;border-radius:var(--radius-lg)}
+.sim-data{margin-top:var(--space-12)}
+.results{font-variant-numeric:lining-nums tabular-nums}
+.results th,.results td{text-align:right;vertical-align:top;padding:var(--space-3) 0 var(--space-3) var(--space-4);border-bottom:1px solid rgb(16 41 31/.18)}
+.results th:first-child{text-align:left;padding-left:0}
+.results thead th{font-size:var(--text-sm);font-weight:400;color:var(--color-text-muted);vertical-align:bottom}
+.results td{font-size:var(--text-lg);font-weight:600;white-space:nowrap}
+.results tbody th{font-weight:600}
+.results small{display:block;font-size:var(--text-sm);font-weight:400;color:var(--color-text-muted)}
+.sim-data .limits{margin-top:var(--space-8)}
+@media(max-width:560px){
+ .results th,.results td{padding-left:var(--space-2)}
+ .results thead th,.results tbody th{font-size:var(--text-xs)}
+ .results td{font-size:var(--text-base)}
+}
