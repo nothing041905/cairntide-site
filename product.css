@@ -72,3 +72,9 @@ footer .mail{font-weight:400;margin-left:var(--space-4)}
  .results thead th,.results tbody th{font-size:var(--text-xs)}
  .results td{font-size:var(--text-base)}
 }
+
+/* 聯絡 */
+.contact .wrap{grid-template-columns:minmax(0,1fr)}
+.contact .mail{margin-top:var(--space-6);font-size:clamp(1.25rem,.9rem + 1.6vw,2rem)}
+.site-header nav a{white-space:nowrap}
+@media(max-width:560px){.site-header nav{gap:var(--space-4);justify-content:space-between}}
